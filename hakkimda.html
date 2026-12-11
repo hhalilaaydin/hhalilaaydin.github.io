@@ -4,19 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hakkımda – Halil Aydın</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="index.html">Halil Aydın</a>
-  <nav><a href="index.html">Ana sayfa</a><a class="active" href="hakkimda.html">Hakkımda</a><a href="blog.html">Blog</a></nav>
+  <a class="brand" href="index.html">Halil<span>.</span>Aydın</a>
+  <nav><a href="index.html">Ana sayfa</a><a class="active" href="hakkimda.html">Hakkımda</a><a href="blog.html">Blog</a><button class="theme-btn" id="theme-btn" aria-label="Temayı değiştir"></button></nav>
 </div></header>
 <main class="wrap">
   <h1>Hakkımda</h1>
-  <p>Ben Halil Aydın. Bilgisayar mühendisiyim ve SRE (Site Reliability Engineer) olarak çalışıyorum.</p>
-  <p>Bir süredir kod yazmaya ara vermiştim. Şimdi yapay zekâ ile gelen yenilikleri öğrenmek ve denemek için yeniden başlıyorum. Bu site, öğrenme yolculuğumun notlarını tuttuğum yer.</p>
-  <p><em>Not: Bu metin taslaktır, birlikte güncelleyeceğiz.</em></p>
+  <p>Ben Halil Aydın. Bilgisayar mühendisiyim ve <b>Nisan 2026'dan beri Garanti BBVA'da Site Reliability Engineer (SRE)</b> olarak çalışıyorum. Daha önce Türk Telekom'da IT operasyon uzmanıydım.</p>
+  <p>Kariyerim yazılım desteği ve operasyonla başladı; Linux, veritabanı ve izleme araçlarında derinleştim. Bir süredir kod yazmaya ara vermiştim; şimdi yapay zekâ ile gelen yenilikleri öğrenmek ve denemek için yeniden başlıyorum. Bu site, öğrenme yolculuğumun notlarını tuttuğum yer.</p>
+
+  <h2>İş deneyimi</h2>
+  <ul class="timeline">
+    <li><b>Site Reliability Engineer (SRE)</b><br><span class="date">Garanti BBVA · Nisan 2026 – Devam ediyor · Bankacılık</span></li>
+    <li><b>IT Operasyon Uzmanı</b><br><span class="date">Türk Telekom · Ocak 2022 – Mart 2026 · Telekomünikasyon</span>
+      <ul>
+        <li>Unix/Linux sistemlerde L2 operasyon desteği, script geliştirme ve devreye alım planlama.</li>
+        <li>Alarm/olay takibi, troubleshooting ve kök neden analizi.</li>
+        <li>Instana, AppDynamics ve Opsbridge ile sistem metriklerinin izlenmesi, performans raporlama.</li>
+        <li>Altyapı ve kapasite planlaması, vendor yönetimi, Oracle veritabanında geliştirme.</li>
+        <li>Atanan projelerde operasyon faz liderliği (analiz, tasarım, geliştirme ve devreye alım takibi).</li>
+      </ul>
+      <p class="stack"><span class="tag">Linux</span><span class="tag">Red Hat</span><span class="tag">Bash</span><span class="tag">Oracle</span><span class="tag">PL/SQL</span><span class="tag">ELK</span><span class="tag">Instana</span><span class="tag">AppDynamics</span></p></li>
+    <li><b>Yazılım Geliştirme Uzmanı</b><br><span class="date">Agito Bilgisayar Yazılım ve Danışmanlık · Mart 2021 – Ocak 2022 · Sigorta</span>
+      <ul><li>PL/SQL, Oracle Forms &amp; Reports ve SOAP/REST web servis entegrasyonları.</li></ul></li>
+    <li><b>Teknik Operasyon Uzmanı</b><br><span class="date">İnnova Bilişim Sistemleri · Ağustos 2020 – Şubat 2021</span>
+      <ul><li>Türk Telekom outsource: Linux, Shell Scripting, WebLogic, AppDynamics, Oracle, Java, SOAP/REST.</li></ul></li>
+    <li><b>Yazılım Destek Uzmanı</b><br><span class="date">Protel Bilgisayar · Aralık 2017 – Mart 2020</span>
+      <ul><li>Micros 3700/9700 ve Oracle Simphony için sahada kurulum ve destek; Oracle/MSSQL sorguları, log analizi, e-fatura/e-arşiv entegrasyonları.</li></ul></li>
+  </ul>
+
+  <h2>Eğitim</h2>
+  <ul class="timeline">
+    <li><b>Çanakkale Onsekiz Mart Üniversitesi</b><br><span class="date">Bilgisayar Mühendisliği (Lisans) · 2013 – 2017</span></li>
+  </ul>
+
+  <h2>Yetenekler</h2>
+  <p><span class="tag">Linux</span><span class="tag">Bash / Shell</span><span class="tag">Oracle</span><span class="tag">PL/SQL</span><span class="tag">SQL</span><span class="tag">MS SQL Server</span><span class="tag">Java</span><span class="tag">C#</span><span class="tag">JavaScript</span><span class="tag">HTML / CSS</span><span class="tag">REST</span><span class="tag">SOAP</span><span class="tag">XML / JSON</span><span class="tag">GitHub</span><span class="tag">Instana</span><span class="tag">AppDynamics</span><span class="tag">ELK</span><span class="tag">Jira</span></p>
+  <p>Diller: Türkçe (anadil), İngilizce (iyi)</p>
+
+  <h2>Sertifika ve kurslar</h2>
+  <ul class="cert-list">
+    <li><b>Instana Monitoring</b> · Türk Telekom · 2025</li>
+    <li><b>Knime</b> · Türk Telekom · 2025</li>
+    <li><b>Agile (Çevik) Metodolojiler ve Scrum</b> · BTK Akademi · 2021</li>
+    <li><b>API ve API Testi</b> · BTK Akademi · 2021</li>
+    <li><b>Java SE</b> · Udemy · 2020</li>
+    <li><b>Kali Linux, Shell Scripting, PL/SQL</b> · Udemy · 2020</li>
+  </ul>
+
+  <h2>İletişim</h2>
+  <div class="btns"><a class="btn primary" href="https://www.linkedin.com/in/halil-ayd%C4%B1n/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/hhalilaaydin" target="_blank" rel="noopener">GitHub</a></div>
 </main>
-<footer><div class="wrap">© Halil Aydın</div></footer>
+<footer><div class="wrap"><span>© Halil Aydın</span><span><a href="https://github.com/hhalilaaydin" target="_blank" rel="noopener">GitHub</a></span></div></footer>
+<script src="app.js"></script>
 </body>
 </html>

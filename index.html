@@ -4,23 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Halil Aydın</title>
-<meta name="description" content="Halil Aydın – Bilgisayar Mühendisi. Kişisel site ve blog.">
+<meta name="description" content="Halil Aydın – Bilgisayar Mühendisi, Site Reliability Engineer. Kişisel site ve blog.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.dataset.theme=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")</script>
 </head>
 <body>
 <header><div class="wrap">
-  <a class="brand" href="index.html">Halil Aydın</a>
-  <nav><a class="active" href="index.html">Ana sayfa</a><a href="hakkimda.html">Hakkımda</a><a href="blog.html">Blog</a></nav>
+  <a class="brand" href="index.html">Halil<span>.</span>Aydın</a>
+  <nav><a class="active" href="index.html">Ana sayfa</a><a href="hakkimda.html">Hakkımda</a><a href="blog.html">Blog</a><button class="theme-btn" id="theme-btn" aria-label="Temayı değiştir"></button></nav>
 </div></header>
 <main class="wrap">
-  <h1>Merhaba, ben Halil 👋</h1>
-  <p class="lead">Bilgisayar Mühendisi · SRE</p>
-  <p>Yapay zekâ ile gelen yenilikleri öğreniyor ve burada notlar alıyorum.</p>
-  <h2>Son yazılar</h2>
-  <ul class="post-list" id="post-list" data-limit="3"></ul>
-  <p><a href="blog.html">Tüm yazılar →</a></p>
+  <section class="hero">
+    <img class="avatar" src="profil.jpg" alt="Halil Aydın" width="112" height="112">
+    <div>
+      <h1>Merhaba, ben <em>Halil</em> 👋</h1>
+      <p class="lead">Bilgisayar Mühendisi · Site Reliability Engineer @ Garanti BBVA</p>
+      <p>Linux, veritabanı ve izleme araçlarıyla kritik sistemleri ayakta tutuyorum. Telekom ve bankacılık dünyasından geliyorum; şimdi yapay zekâ ile gelen yenilikleri öğrenip burada paylaşıyorum.</p>
+      <div class="btns">
+        <a class="btn primary" href="hakkimda.html">Deneyimim</a>
+        <a class="btn" href="https://github.com/hhalilaaydin" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="blog.html">Blog</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats">
+    <div class="stat"><b>9+ yıl</b><span>Kurumsal BT deneyimi</span></div>
+    <div class="stat"><b>2 sektör</b><span>Telekom &amp; bankacılık</span></div>
+    <div class="stat"><b>SRE</b><span>Güvenilirlik &amp; operasyon</span></div>
+  </div>
+
+  <h2>Neler yapıyorum?</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">📈</div><h3>İzleme &amp; kök neden analizi</h3><p>Instana, AppDynamics, Opsbridge ve ELK ile alarm takibi, troubleshooting ve performans raporlama.</p><span class="status">Instana · AppDynamics · ELK</span></div>
+    <div class="card"><div class="icon">🐧</div><h3>Linux &amp; otomasyon</h3><p>Unix/Linux (Red Hat) sistemlerinde L2 operasyon desteği ve Bash/Shell ile script geliştirme.</p><span class="status">Linux · Bash</span></div>
+    <div class="card"><div class="icon">🗄️</div><h3>Veritabanı</h3><p>Oracle ve MSSQL üzerinde sorgu, inceleme ve PL/SQL geliştirme.</p><span class="status">Oracle · PL/SQL · MSSQL</span></div>
+    <div class="card"><div class="icon">🔌</div><h3>Entegrasyon &amp; API</h3><p>SOAP/REST servisleri, XML/JSON ve middleware tarafında analiz ve devreye alım süreçleri.</p><span class="status">REST · SOAP · Java</span></div>
+  </div>
 </main>
-<footer><div class="wrap">© Halil Aydın</div></footer>
+<footer><div class="wrap"><span>© Halil Aydın</span><span><a href="https://github.com/hhalilaaydin" target="_blank" rel="noopener">GitHub</a></span></div></footer>
 <script src="app.js"></script>
 </body>
 </html>
